@@ -1,1 +1,3 @@
- To create a profile page using HTML.
+Create a basic HTMLS webpage a pecsmal profile
+HTMLS document Structure. headings, demonstrating the 
+paragraphs, text formatting, and hyperlinks_
