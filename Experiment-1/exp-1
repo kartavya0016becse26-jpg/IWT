@@ -1,0 +1,25 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+ Theory: Client–Server Architecture
+
+Client–Server Architecture is a model in which two main components, the client and the server, communicate with each other over a network to exchange information and provide services.
+1. Client: A client is a computer, laptop, or mobile device used to access applications and services. A web browser such as Google Chrome acts as a client. It sends requests to the server for webpages, files, and other resources.
+2. Server: A server is a computer or software program that provides services, resources, or data to clients over a network. It receives client requests, processes them, and sends the appropriate responses.
+3. Working of Client–Server Architecture:
+1.	The user enters a website address in the web browser.
+2.	The browser sends an HTTP or HTTPS request to the web server.
+3.	The server receives and processes the request.
+4.	The server sends an HTTP response containing the requested webpage or resource.
+5.	The browser displays the received content to the user.
+Example: When a user opens Google, the browser requests the webpage from Google's server. The server responds with the required resources, and the browser displays the webpage.
+
+HTTP Request–Response Model
+
+HTTP (HyperText Transfer Protocol) is a communication protocol used to transfer webpages and other resources between a client and a web server. It follows a request–response model, where the client sends a request and the server returns a response.
+An HTTP request may contain a request method, URL, headers, and sometimes a body. Common methods include GET and POST.
+An HTTP response contains a status code, headers, and sometimes a body. Common status codes include:
+•	200 OK: The request was successful.
+•	404 Not Found: The requested resource could not be found.
+•	500 Internal Server Error: The server encountered an error.
+Browser Developer Tools
+Browser Developer Tools (DevTools) are built-in browser utilities used to inspect and debug webpages. The Network tab helps developers observe HTTP requests and responses, request methods, status codes, and headers.
+
