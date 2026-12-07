@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessible Student Portal</title>
+<style>
+  html, body { height: 100%; margin: 0; font-family: Arial, sans-serif; font-size: 14px; }
+  table.page { width: 100%; height: 100%; border-collapse: collapse; }
+  td { vertical-align: top; padding: 8px; }
+  h1, h2, h3, p { margin: 4px 0; }
+  a { color: #0000cc; }
+  a:focus, input:focus, select:focus, textarea:focus, button:focus { outline: 3px solid #ff9900; }
+  .skip { position: absolute; left: -999px; }
+  .skip:focus { left: 0; top: 0; background: #ffff99; padding: 4px; }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to Main Content</a>
+
+<table class="page" border="1">
+
+  <!-- HEADER -->
+  <tr style="height:12%">
+    <td colspan="3" bgcolor="#e6eeff">
+      <header>
+        <table width="100%">
+          <tr>
+            <td width="15%">
+              <img src="college-logo.jpg" alt="College Logo" width="70" height="70">
+            </td>
+            <td align="center">
+              <h1>CHITKARA UNIVERSITY</h1>
+              <h2>Accessible Student Portal</h2>
+              <p>Learn | Explore | Achieve</p>
+            </td>
+            <td width="15%" align="right" valign="top">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpeOj_XEEYIrVbgkJuFxs8-gDQC0szRr5Ef7QCqlqepg&s=10"
+                   alt="University image" width="90" height="70">
+            </td>
+          </tr>
+        </table>
+      </header>
+    </td>
+  </tr>
+
+  <!-- NAVIGATION -->
+  <tr style="height:5%">
+    <td colspan="3" align="center" bgcolor="#f2f2f2">
+      <nav aria-label="Main Navigation">
+        <a href="#main">Home</a> |
+        <a href="#notices">Notices</a> |
+        <a href="#resources">Resources</a> |
+        <a href="#contact">Contact</a> |
+        <a href="#feedback">Feedback</a>
+      </nav>
+    </td>
+  </tr>
+
+  <!-- MAIN CONTENT -->
+  <tr>
+    <td width="33%">
+      <main id="main" tabindex="-1">
+        <section>
+          <h2>Welcome to the Student Portal</h2>
+          <p>This portal provides academic information, important announcements and learning resources in an organized format. Semantic HTML and clear labels make the page easier to understand and navigate.</p>
+          <h3>Our Objectives</h3>
+          <ul>
+            <li>Provide clear and organized information.</li>
+            <li>Support keyboard and screen-reader users.</li>
+            <li>Make forms easy to understand and complete.</li>
+          </ul>
+        </section>
+      </main>
+
+      <section id="notices">
+        <h2>Important Notices</h2>
+        <article>
+          <h3>Academic Updates</h3>
+          <p>Check official announcements for examination schedules and academic activities.</p>
+        </article>
+        <article>
+          <h3>Practical Assignments</h3>
+          <p>Complete assignments on time and follow the instructions provided by faculty.</p>
+        </article>
+      </section>
+    </td>
+
+    <td width="27%">
+      <section id="resources">
+        <h2>Learning Resources</h2>
+        <ul>
+          <li><a href="https://www.w3schools.com/html/">HTML Tutorials</a></li>
+          <li><a href="https://www.w3schools.com/accessibility/">Accessibility Tutorials</a></li>
+          <li><a href="https://www.chitkara.edu.in/">University Website</a></li>
+        </ul>
+      </section>
+
+      <section id="feedback">
+        <h2>Feedback</h2>
+        <form action="#feedback" method="get">
+          <p>
+            <label for="comments">Your Comments:</label><br>
+            <textarea id="comments" name="comments" rows="5" style="width:95%"></textarea>
+          </p>
+          <p><button type="submit">Send Feedback</button></p>
+        </form>
+      </section>
+    </td>
+
+    <td width="40%">
+      <section id="contact">
+        <h2>Student Contact Form</h2>
+        <form action="#contact" method="get">
+          <p>
+            <label for="name">Full Name (required):</label><br>
+            <input type="text" id="name" name="name" autocomplete="name" required style="width:90%">
+          </p>
+          <p>
+            <label for="email">Email Address (required):</label><br>
+            <input type="email" id="email" name="email" autocomplete="email" required style="width:90%">
+          </p>
+          <p>
+            <label for="course">Select Course:</label><br>
+            <select id="course" name="course">
+              <option value="">Choose a course</option>
+              <option value="cse">Computer Science</option>
+              <option value="it">Information Technology</option>
+              <option value="other">Other</option>
+            </select>
+          </p>
+          <fieldset>
+            <legend>Preferred Contact Method</legend>
+            <input type="radio" id="mail" name="method" value="email">
+            <label for="mail">Email</label>
+            <input type="radio" id="phone" name="method" value="phone">
+            <label for="phone">Phone</label>
+          </fieldset>
+          <p>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="3" style="width:90%"></textarea>
+          </p>
+          <p>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+          </p>
+        </form>
+      </section>
+    </td>
+  </tr>
+
+  <!-- FOOTER -->
+  <tr style="height:5%">
+    <td colspan="3" align="center" bgcolor="#e6eeff">
+      <footer>
+        <p>&copy; 2026 Chitkara University | Accessible Student Portal</p>
+      </footer>
+    </td>
+  </tr>
+
+</table>
+
+</body>
+</html>
